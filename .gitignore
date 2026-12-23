@@ -10,4 +10,4 @@ wheels/
 .venv
 
 # other stuff
-.game_state.jsonl
+game_state.jsonl
